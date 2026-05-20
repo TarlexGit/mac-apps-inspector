@@ -1,0 +1,13 @@
+[package]
+name = "mac-app-inspector"
+version = "0.3.0"
+edition = "2021"
+description = "CLI tool to classify macOS .app bundles by CPU architecture (Intel / Apple Silicon / Universal)"
+readme = "README.md"
+license = "MIT"
+keywords = ["macos", "apple-silicon", "mach-o", "rosetta", "arm64", "cli", "universal-binary"]
+categories = ["command-line-utilities", "development-tools"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
